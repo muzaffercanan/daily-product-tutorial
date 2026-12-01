@@ -16,4 +16,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 
 ## Log
 <!-- LOG:START -->
+- 2026-12-01 · 🎮 [Estimating LTV from a Power-Law Retention Curve](2026/12/2026-12-01-ltv-from-retention-curve/)
 <!-- LOG:END -->
