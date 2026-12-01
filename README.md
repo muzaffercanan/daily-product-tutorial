@@ -1,11 +1,13 @@
-# Daily Learning
+# Mobile Gaming Product — Daily
 
-Every day: one concept, one short note, one working example.
+Every day: one mobile gaming product concept, one short note, one runnable example.
 
 ## Topics
-- 🎮 Mobile gaming product (monetization, retention, LiveOps, metrics, game economy)
-- 🏗️ System design & backend
-- 🤖 AI / LLM development
+- 💰 Monetization — IAP, ads, battle pass, pricing, offers
+- 🔁 Retention & engagement — core loops, FTUE/onboarding, D1/D7/D30
+- 📅 LiveOps — events, seasons, content cadence
+- ⚖️ Game economy — currencies, sinks & sources, balancing
+- 📊 Metrics & experimentation — DAU/MAU, ARPDAU, LTV, A/B testing, analytics
 
 ## Structure
 ```
