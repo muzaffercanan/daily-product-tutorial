@@ -24,4 +24,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-04 · 🔁 [FTUE Funnel: Prioritizing Tutorial Fixes by D1 Lift](2026/12/2026-12-04-ftue-funnel-step-prioritization/)
 - 2026-12-05 · 📅 [Event Milestone Tiers: Setting Point Thresholds from Target Completion Rates](2026/12/2026-12-05-event-milestone-thresholds/)
 - 2026-12-06 · 📊 [A/B Test Planning: Sample Size, MDE & Runtime for a D7 Retention Test](2026/12/2026-12-06-ab-test-sample-size-runtime/)
+- 2026-12-07 · ⚖️ [Gacha Pity Systems: Effective Drop Rate & Expected Cost per Featured Item](2026/12/2026-12-07-gacha-pity-expected-cost/)
 <!-- LOG:END -->
