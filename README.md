@@ -26,4 +26,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-06 · 📊 [A/B Test Planning: Sample Size, MDE & Runtime for a D7 Retention Test](2026/12/2026-12-06-ab-test-sample-size-runtime/)
 - 2026-12-07 · ⚖️ [Gacha Pity Systems: Effective Drop Rate & Expected Cost per Featured Item](2026/12/2026-12-07-gacha-pity-expected-cost/)
 - 2026-12-08 · 💰 [Starter Pack Pricing: Picking the Price Point for First-Purchase Conversion](2026/12/2026-12-08-starter-pack-price-point/)
+- 2026-12-09 · 🔁 [Push Notification Frequency: Incremental Returns vs. Opt-Out Cost](2026/12/2026-12-09-push-frequency-optimization/)
 <!-- LOG:END -->
