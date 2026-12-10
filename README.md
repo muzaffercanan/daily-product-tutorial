@@ -27,4 +27,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-07 · ⚖️ [Gacha Pity Systems: Effective Drop Rate & Expected Cost per Featured Item](2026/12/2026-12-07-gacha-pity-expected-cost/)
 - 2026-12-08 · 💰 [Starter Pack Pricing: Picking the Price Point for First-Purchase Conversion](2026/12/2026-12-08-starter-pack-price-point/)
 - 2026-12-09 · 🔁 [Push Notification Frequency: Incremental Returns vs. Opt-Out Cost](2026/12/2026-12-09-push-frequency-optimization/)
+- 2026-12-10 · 📅 [Limited-Time Sales: Measuring Net Incrementality and Pull-Forward](2026/12/2026-12-10-sale-pull-forward-incrementality/)
 <!-- LOG:END -->
