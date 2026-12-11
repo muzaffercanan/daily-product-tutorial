@@ -28,4 +28,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-08 · 💰 [Starter Pack Pricing: Picking the Price Point for First-Purchase Conversion](2026/12/2026-12-08-starter-pack-price-point/)
 - 2026-12-09 · 🔁 [Push Notification Frequency: Incremental Returns vs. Opt-Out Cost](2026/12/2026-12-09-push-frequency-optimization/)
 - 2026-12-10 · 📅 [Limited-Time Sales: Measuring Net Incrementality and Pull-Forward](2026/12/2026-12-10-sale-pull-forward-incrementality/)
+- 2026-12-11 · 📊 [ROAS Payback: Setting a D7 ROAS Target for User Acquisition](2026/12/2026-12-11-roas-payback-d7-target/)
 <!-- LOG:END -->
