@@ -29,4 +29,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-09 · 🔁 [Push Notification Frequency: Incremental Returns vs. Opt-Out Cost](2026/12/2026-12-09-push-frequency-optimization/)
 - 2026-12-10 · 📅 [Limited-Time Sales: Measuring Net Incrementality and Pull-Forward](2026/12/2026-12-10-sale-pull-forward-incrementality/)
 - 2026-12-11 · 📊 [ROAS Payback: Setting a D7 ROAS Target for User Acquisition](2026/12/2026-12-11-roas-payback-d7-target/)
+- 2026-12-12 · ⚖️ [Energy Systems: Sizing the Cap and Regen Rate Around Real Sessions](2026/12/2026-12-12-energy-system-cap-regen/)
 <!-- LOG:END -->
