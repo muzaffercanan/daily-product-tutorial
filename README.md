@@ -30,4 +30,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-10 · 📅 [Limited-Time Sales: Measuring Net Incrementality and Pull-Forward](2026/12/2026-12-10-sale-pull-forward-incrementality/)
 - 2026-12-11 · 📊 [ROAS Payback: Setting a D7 ROAS Target for User Acquisition](2026/12/2026-12-11-roas-payback-d7-target/)
 - 2026-12-12 · ⚖️ [Energy Systems: Sizing the Cap and Regen Rate Around Real Sessions](2026/12/2026-12-12-energy-system-cap-regen/)
+- 2026-12-13 · 💰 [Battle Pass Pacing: XP per Tier, Completion Rate & Tier-Skip Revenue](2026/12/2026-12-13-battle-pass-pacing/)
 <!-- LOG:END -->
