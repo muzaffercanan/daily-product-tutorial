@@ -34,4 +34,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-14 · 🔁 [Defining Churn: Choosing the Inactivity Window from Return Rates](2026/12/2026-12-14-churn-inactivity-window/)
 - 2026-12-15 · 📅 [Event Cadence: Fitting Event Fatigue to Choose the Gap Between Events](2026/12/2026-12-15-event-cadence-fatigue/)
 - 2026-12-16 · 📊 [Sample Ratio Mismatch: Checking Your A/B Split Before Reading Results](2026/12/2026-12-16-sample-ratio-mismatch/)
+- 2026-12-17 · ⚖️ [Upgrade Cost Curves: Matching Cost Growth to Income Growth](2026/12/2026-12-17-upgrade-cost-curves/)
 <!-- LOG:END -->
