@@ -37,4 +37,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-17 · ⚖️ [Upgrade Cost Curves: Matching Cost Growth to Income Growth](2026/12/2026-12-17-upgrade-cost-curves/)
 - 2026-12-18 · 💰 [Payer Concentration: Measuring Whale Dependency with Top-Share, Gini & Whale Shock](2026/12/2026-12-18-payer-concentration-whales/)
 - 2026-12-19 · 🔁 [Daily Login Calendars: Strict Streak vs. Grace Day vs. Cumulative](2026/12/2026-12-19-login-calendar-streak-design/)
+- 2026-12-20 · 📅 [Leaderboard Tournaments: Bracket Size & Matched vs. Random Groups](2026/12/2026-12-20-leaderboard-bracket-sizing/)
 <!-- LOG:END -->
