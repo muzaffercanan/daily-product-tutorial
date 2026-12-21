@@ -38,4 +38,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-18 · 💰 [Payer Concentration: Measuring Whale Dependency with Top-Share, Gini & Whale Shock](2026/12/2026-12-18-payer-concentration-whales/)
 - 2026-12-19 · 🔁 [Daily Login Calendars: Strict Streak vs. Grace Day vs. Cumulative](2026/12/2026-12-19-login-calendar-streak-design/)
 - 2026-12-20 · 📅 [Leaderboard Tournaments: Bracket Size & Matched vs. Random Groups](2026/12/2026-12-20-leaderboard-bracket-sizing/)
+- 2026-12-21 · 📊 [CUPED: Cutting A/B Test Variance with Pre-Experiment Data](2026/12/2026-12-21-cuped-variance-reduction/)
 <!-- LOG:END -->
