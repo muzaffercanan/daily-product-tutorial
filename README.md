@@ -41,4 +41,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-21 · 📊 [CUPED: Cutting A/B Test Variance with Pre-Experiment Data](2026/12/2026-12-21-cuped-variance-reduction/)
 - 2026-12-22 · ⚖️ [Speed-Up Pricing: Building a Gems-for-Time Curve That Can't Be Gamed](2026/12/2026-12-22-speedup-skip-pricing/)
 - 2026-12-23 · 💰 [Interstitial Frequency Caps: Trading Ad Revenue Against D7 Retention](2026/12/2026-12-23-interstitial-frequency-cap/)
+- 2026-12-24 · 🔁 [Churn-Risk Scoring: Choosing Who Gets the Win-Back Offer](2026/12/2026-12-24-churn-risk-targeting/)
 <!-- LOG:END -->
