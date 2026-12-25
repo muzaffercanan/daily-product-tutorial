@@ -42,4 +42,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-22 · ⚖️ [Speed-Up Pricing: Building a Gems-for-Time Curve That Can't Be Gamed](2026/12/2026-12-22-speedup-skip-pricing/)
 - 2026-12-23 · 💰 [Interstitial Frequency Caps: Trading Ad Revenue Against D7 Retention](2026/12/2026-12-23-interstitial-frequency-cap/)
 - 2026-12-24 · 🔁 [Churn-Risk Scoring: Choosing Who Gets the Win-Back Offer](2026/12/2026-12-24-churn-risk-targeting/)
+- 2026-12-25 · 📅 [Offer Price Ladders: Step Up After a Purchase, Step Down After a Decline](2026/12/2026-12-25-offer-price-ladder/)
 <!-- LOG:END -->
