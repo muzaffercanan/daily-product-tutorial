@@ -45,4 +45,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-25 · 📅 [Offer Price Ladders: Step Up After a Purchase, Step Down After a Decline](2026/12/2026-12-25-offer-price-ladder/)
 - 2026-12-26 · 📊 [Growth Accounting: Splitting MAU into New, Retained, Resurrected & Churned](2026/12/2026-12-26-growth-accounting-quick-ratio/)
 - 2026-12-27 · ⚖️ [Collection Albums: Coupon-Collector Math & Sizing the Duplicate Exchange](2026/12/2026-12-27-collection-album-duplicates/)
+- 2026-12-28 · 💰 [VIP Subscriptions: Weekly vs. Monthly LTV, Payment Recovery & the 85% Year-Two Split](2026/12/2026-12-28-vip-subscription-ltv/)
 <!-- LOG:END -->
