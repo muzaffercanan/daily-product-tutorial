@@ -49,4 +49,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-29 · 🔁 [Push-Permission Prompt Timing: Launch Ask vs. Contextual Ask vs. Soft Pre-Prompt](2026/12/2026-12-29-push-permission-prompt-timing/)
 - 2026-12-30 · 📅 [App Store In-App Events: Fitting a LiveOps Calendar into the Store's Event Slots](2026/12/2026-12-30-app-store-in-app-event-calendar/)
 - 2026-12-31 · 📊 [Peeking at A/B Tests: False-Positive Inflation & the mSPRT Fix](2026/12/2026-12-31-ab-test-peeking-msprt/)
+- 2027-01-01 · ⚖️ [Gem Pack Ladders: Bonus Curves, Dominated Packs & the Real Price of a Pull](2027/01/2027-01-01-gem-pack-ladder/)
 <!-- LOG:END -->
