@@ -50,4 +50,5 @@ YYYY/MM/YYYY-MM-DD-<slug>/
 - 2026-12-30 · 📅 [App Store In-App Events: Fitting a LiveOps Calendar into the Store's Event Slots](2026/12/2026-12-30-app-store-in-app-event-calendar/)
 - 2026-12-31 · 📊 [Peeking at A/B Tests: False-Positive Inflation & the mSPRT Fix](2026/12/2026-12-31-ab-test-peeking-msprt/)
 - 2027-01-01 · ⚖️ [Gem Pack Ladders: Bonus Curves, Dominated Packs & the Real Price of a Pull](2027/01/2027-01-01-gem-pack-ladder/)
+- 2027-01-02 · 💰 [Consumable Refunds: Consumption Reporting, Gem Clawback & Net IAP Revenue](2027/01/2027-01-02-consumable-refund-clawback/)
 <!-- LOG:END -->
